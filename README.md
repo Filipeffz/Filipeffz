@@ -12,121 +12,22 @@ Sou estudante de Engenharia de Software e tenho muita vontade de criar soluçõe
 
 
         
-<img 
-align= "left"
-alt= "JAVA"
-title="JAVA"
-width="30px"
-style="padding-right: 10px"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" /> 
+![Java](https://skillicons.dev/icons?i=java&theme=dark)
+![Python](https://skillicons.dev/icons?i=python&theme=dark)
+![c](https://skillicons.dev/icons?i=c&theme=light)
+![SQLite](https://skillicons.dev/icons?i=sqlite&theme=dark)
+![Mysql](https://skillicons.dev/icons?i=mysql&theme=dark)
 
-<img 
-align= "left"
-alt= "PYTHON"
-title="PYTHON"
-width="30px"
-style="padding-right: 10px"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-
-<img 
-align= "left"
-alt= "C"
-title="C"
-width="30px"
-style="padding-right: 10px"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" />
-
-
-<img 
-align= "left"
-alt= "MYSQL"
-title="SQL"
-width="30px"
-style="padding-right: 10px"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />
-
-<img 
-align= "left"
-alt= "SQL Oracle"
-title="SQL Oracle"
-width="30px"
-style="padding-right: 10px"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" />
-
-
-<img 
-align= "left"
-alt= "SQLITE"
-title="SQLITE"
-width="30px"
-style="padding-right: 10px"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" />
-
-
-
-<br/>
-<br/>
 
 ### ⚙️ Ferramentas 
 
+![Intellij](https://skillicons.dev/icons?i=idea&theme=dark)
+![Pycharm](https://skillicons.dev/icons?i=pycharm&theme=dark)    
+![Clion](https://skillicons.dev/icons?i=clion&theme=dark)
+![GitHub](https://skillicons.dev/icons?i=github&theme=dark)
+![Git](https://skillicons.dev/icons?i=git&theme=dark)
+![VScode](https://skillicons.dev/icons?i=vscode&theme=dark)
 
-<img 
-align= "left"
-alt= "INTELLIJ"
-title="intellij"
-width="30px"
-style="padding-right: 10px"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" />  
-
-<img 
-align= "left"
-alt= "PYCHARM"
-title="pycharm"
-width="30px"
-style="padding-right: 10px"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pycharm/pycharm-original.svg" />           
-          
-
-
-          
-<img 
-align= "left"
-alt= "Clion"
-title="Clion"
-width="30px"
-style="padding-right: 10px"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/clion/clion-original.svg" />
-          
-
-<img 
-align= "left"
-alt= "GITHUB"
-title="github"
-width="30px"
-style="padding-right: 10px"
-img src="https://github.com/user-attachments/assets/9b5f4020-71fe-4814-8d5f-007ba8db7368"/>
-
-
-<img
-align= "left"
-alt= "GIT"
-title="git"
-width="30px"
-style="padding-right: 10px"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
-
-
-<img 
-align= "left"
-alt= "VSCODE"
-title="VSCODE"
-width="30px"
-style="padding-right: 10px"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" />
-
-
-<br/>
-<br/>
 
 ### 📊 Estatísticas
 

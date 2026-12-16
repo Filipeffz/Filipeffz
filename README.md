@@ -47,11 +47,22 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-origi
 
 <img 
 align= "left"
+alt= "SQL Oracle"
+title="SQL Oracle"
+width="30px"
+style="padding-right: 10px"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" />
+
+
+<img 
+align= "left"
 alt= "SQLITE"
 title="SQLITE"
 width="30px"
 style="padding-right: 10px"
 src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" />
+
+
 
 <br/>
 <br/>

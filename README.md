@@ -124,9 +124,13 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-ori
 <div align="center">
         
 
-![Top Languages](https://github-readme-stats-silk-theta-23.vercel.app/api/top-langs?username=Filipeffz&layout=compact&langs_count=10&theme=tokyonight&v=3) 
+<div>
+<a align="right">
+<img width="48%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Filipeffz&layout=compact&title_color=2f97c1&icon_color=f5b700&&text_color=0cf574&bg_color=040f0f" alt="Filipeffz github stats" />
+</a>
 
-![GitHub Stats](https://github-readme-stats-silk-theta-23.vercel.app/api?username=Filipeffz&show_icons=true&commits_year=2026&theme=tokyonight&v=3)
+
+</div>
 
 
 

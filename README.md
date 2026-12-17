@@ -7,7 +7,7 @@ I am a Software Engineering student with a strong desire to create technological
 Sou estudante de Engenharia de Software e tenho muita vontade de criar soluções tecnológicas que realmente façam a diferença na vida das pessoas. Estou sempre buscando aprender mais, principalmente em lógica de programação, fundamentos da computação e boas práticas de desenvolvimento. Tenho curiosidade, gosto de entender como as coisas funcionam por trás e estou sempre disposto a evoluir e encarar novos desafios.
 
 ---
-### Atividade no GitHub :octocat:
+### :octocat: Atividade no GitHub 
 
 ![snake animation](https://raw.githubusercontent.com/Filipeffz/Filipeffz/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
 ![snake animation](https://raw.githubusercontent.com/Filipeffz/Filipeffz/output/github-contribution-grid-snake.svg#gh-light-mode-only)
@@ -20,7 +20,7 @@ Sou estudante de Engenharia de Software e tenho muita vontade de criar soluçõe
 ![c](https://skillicons.dev/icons?i=c&theme=light)
 ![SQLite](https://skillicons.dev/icons?i=sqlite&theme=dark)
 ![Mysql](https://skillicons.dev/icons?i=mysql&theme=dark)
-<img src="./oracle.png" width="48" height="48" alt="Oracle" />
+<!-- <img src="./oracle.png" width="48" height="48" alt="Oracle" /> -->
 
 ### ⚙️ Ferramentas
 

@@ -10,8 +10,10 @@ Sou estudante de Engenharia de Software e tenho muita vontade de criar soluçõe
 
 ### 🤖 Linguagens e Tecnologias
 
-![Java](https://skillicons.dev/icons?i=java&theme=dark) ![Python](https://skillicons.dev/icons?i=python&theme=dark)
-![c](https://skillicons.dev/icons?i=c&theme=light) ![SQLite](https://skillicons.dev/icons?i=sqlite&theme=dark)
+![Java](https://skillicons.dev/icons?i=java&theme=dark)
+![Python](https://skillicons.dev/icons?i=python&theme=dark)
+![c](https://skillicons.dev/icons?i=c&theme=light)
+![SQLite](https://skillicons.dev/icons?i=sqlite&theme=dark)
 ![Mysql](https://skillicons.dev/icons?i=mysql&theme=dark)
 <img src="./oracle.png" width="48" height="48" alt="Oracle" />
 

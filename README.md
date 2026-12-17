@@ -30,8 +30,18 @@ Sou estudante de Engenharia de Software e tenho muita vontade de criar soluçõe
 
 <div align="left">
 <a href="https://github.com/Filipeffz">
-<img width="48%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Filipeffz&layout=compact&theme=tokyonight&hide_border=true&hide=HTML" alt="Filipeffz github stats" />
+<img width="48%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Filipeffz&layout=compact&theme=dark&hide_border=true&hide=HTML" alt="Filipeffz github stats" />
 </a>
 </div>
+
+
+<div align = "left">
+  
+![Status Lelepg](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Filipeffz&theme=dark)
+</div>
+
+
+
+![github contribution grid snake animation](https://raw.githubusercontent.com/Eliedson1979/Eliedson1979/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
 
 

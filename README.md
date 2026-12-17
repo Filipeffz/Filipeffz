@@ -18,8 +18,10 @@ Sou estudante de Engenharia de Software e tenho muita vontade de criar soluçõe
 
 ### 📊 Estatísticas
 
-<div align="center">
+<div align="left">
 <a href="https://github.com/Filipeffz">
-<img width="48%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Filipeffz&layout=compact&theme=tokyonight&hide_border=true" alt="Filipeffz github stats" />
+<img width="35%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Filipeffz&layout=compact&theme=transparent&hide_border=true&hide=HTML" alt="Filipeffz github stats" />
 </a>
 </div>
+
+

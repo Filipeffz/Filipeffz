@@ -9,7 +9,8 @@ Sou estudante de Engenharia de Software e tenho muita vontade de criar soluçõe
 ---
 ### Atividade no GitHub :octocat:
 
-![github contribution grid snake animation](https://raw.githubusercontent.com/Eliedson1979/Eliedson1979/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
+![snake animation](https://raw.githubusercontent.com/Filipeffz/Filipeffz/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
+![snake animation](https://raw.githubusercontent.com/Filipeffz/Filipeffz/output/github-contribution-grid-snake.svg#gh-light-mode-only)
 
 
 ### 🤖 Linguagens e Tecnologias
@@ -31,8 +32,6 @@ Sou estudante de Engenharia de Software e tenho muita vontade de criar soluçõe
 ![VScode](https://skillicons.dev/icons?i=vscode&theme=dark)
 
 ### 📊 Estatísticas
-
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Filipeffz&theme=gotham)](https://github.com/Eliedson1979/github-readme-activity-graph)
 
 
 <div align="left">

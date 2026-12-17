@@ -10,39 +10,16 @@ Sou estudante de Engenharia de Software e tenho muita vontade de criar soluçõe
 
 ### 🤖 Linguagens e Tecnologias
 
+![Java](https://skillicons.dev/icons?i=java&theme=dark) ![Python](https://skillicons.dev/icons?i=python&theme=dark) ![c](https://skillicons.dev/icons?i=c&theme=light) ![SQLite](https://skillicons.dev/icons?i=sqlite&theme=dark) ![Mysql](https://skillicons.dev/icons?i=mysql&theme=dark) <img src="./oracle.png" width="48" height="48" alt="Oracle" />
 
-        
-![Java](https://skillicons.dev/icons?i=java&theme=dark)
-![Python](https://skillicons.dev/icons?i=python&theme=dark)
-![c](https://skillicons.dev/icons?i=c&theme=light)
-![SQLite](https://skillicons.dev/icons?i=sqlite&theme=dark)
-![Mysql](https://skillicons.dev/icons?i=mysql&theme=dark)
+### ⚙️ Ferramentas
 
-
-### ⚙️ Ferramentas 
-
-![Intellij](https://skillicons.dev/icons?i=idea&theme=dark)
-![Pycharm](https://skillicons.dev/icons?i=pycharm&theme=dark)    
-![Clion](https://skillicons.dev/icons?i=clion&theme=dark)
-![GitHub](https://skillicons.dev/icons?i=github&theme=dark)
-![Git](https://skillicons.dev/icons?i=git&theme=dark)
-![VScode](https://skillicons.dev/icons?i=vscode&theme=dark)
-
+![Intellij](https://skillicons.dev/icons?i=idea&theme=dark) ![Pycharm](https://skillicons.dev/icons?i=pycharm&theme=dark) ![Clion](https://skillicons.dev/icons?i=clion&theme=dark) ![GitHub](https://skillicons.dev/icons?i=github&theme=dark) ![Git](https://skillicons.dev/icons?i=git&theme=dark) ![VScode](https://skillicons.dev/icons?i=vscode&theme=dark)
 
 ### 📊 Estatísticas
 
-
-
 <div align="center">
-        
-
-<div>
-<a align="right">
-<img width="48%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Filipeffz&layout=compact&title_color=2f97c1&icon_color=f5b700&&text_color=0cf574&bg_color=040f0f" alt="Filipeffz github stats" />
+<a href="https://github.com/Filipeffz">
+<img width="48%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Filipeffz&layout=compact&title_color=2f97c1&icon_color=f5b700&text_color=0cf574&bg_color=040f0f" alt="Filipeffz github stats" />
 </a>
-
-
 </div>
-
-
-

@@ -35,9 +35,9 @@ Sou estudante de Engenharia de Software e tenho muita vontade de criar soluçõe
 
 <div align="left">
   <a href="https://github.com/Filipeffz">
-    <img height="200px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Filipeffz&layout=compact&theme=dark&hide_border=true&hide=HTML&card_width=420" alt="Linguagens mais usadas" />
+    <img width="48%" height="200px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Filipeffz&layout=compact&theme=dark&hide_border=true&hide=HTML" alt="Linguagens mais usadas" />
   </a>
   <a href="https://github.com/Filipeffz">
-    <img height="200px" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Filipeffz&theme=dark" alt="Estatísticas do GitHub" />
+    <img width="48%" height="200px" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Filipeffz&theme=dark" alt="Estatísticas do GitHub" />
   </a>
 </div>

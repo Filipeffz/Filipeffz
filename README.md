@@ -13,6 +13,19 @@ Sou estudante de Engenharia de Software e tenho muita vontade de criar soluçõe
 ![snake animation](https://raw.githubusercontent.com/Filipeffz/Filipeffz/output/github-contribution-grid-snake.svg#gh-light-mode-only)
 
 
+
+### 📊 Estatísticas
+
+<div align="left">
+  <a href="https://github.com/Filipeffz">
+    <img width="48%" height="200px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Filipeffz&layout=compact&theme=dark&hide_border=true&hide=HTML" alt="Linguagens mais usadas" />
+  </a>
+  <a href="https://github.com/Filipeffz">
+    <img width="48%" height="200px" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Filipeffz&theme=dark" alt="Estatísticas do GitHub" />
+  </a>
+</div>
+
+
 ### 🤖 Linguagens e Tecnologias
 
 ![Java](https://skillicons.dev/icons?i=java&theme=dark)
@@ -30,14 +43,3 @@ Sou estudante de Engenharia de Software e tenho muita vontade de criar soluçõe
 ![GitHub](https://skillicons.dev/icons?i=github&theme=dark)
 ![Git](https://skillicons.dev/icons?i=git&theme=dark)
 ![VScode](https://skillicons.dev/icons?i=vscode&theme=dark)
-
-### 📊 Estatísticas
-
-<div align="left">
-  <a href="https://github.com/Filipeffz">
-    <img width="48%" height="200px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Filipeffz&layout=compact&theme=dark&hide_border=true&hide=HTML" alt="Linguagens mais usadas" />
-  </a>
-  <a href="https://github.com/Filipeffz">
-    <img width="48%" height="200px" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Filipeffz&theme=dark" alt="Estatísticas do GitHub" />
-  </a>
-</div>
